@@ -25,3 +25,7 @@ The working kit for David's shared multi-AI conversation and work system — plu
 ## Status (2026-12-16)
 
 Crew-unanimous candidate architecture filed (`theory/18_ARCHITECTURE_*`): vertical spine, horizontal bridges, four components with different jobs. Spine review running in the MBSG working folder; three rulings in David's queue. The consilience atlas works by double-click (self-contained, no server).
+
+## Rights
+
+Working material of David Lowe (POF 2828, Theophysics). Third-party material in `reference/` remains under its own licenses (see each `LICENSE` file); it is included as working copies for review challenges, not for republication.
