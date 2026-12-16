@@ -1,0 +1,146 @@
+{
+  "version": "0.1",
+  "date": "2026-12-15",
+  "note": "Category -> questioning protocol. The checkbox opens a cross-examination, never a rubber stamp. Question sets are grounded in the Thinking Systems Atlas (logic_atlas 03.05 first-principles, 03.06 Socratic method: 'encode question and response logs, not an automatic truth verdict') and in the failure modes the crew actually hit (smuggled premises, uniform-input assumption, factor-of-2, equality-at-zero, branch-tag-as-proof). Every review ends with the universal block.",
+  "categories": {
+    "theological_axiom": {
+      "method": "boundary elenchus",
+      "atlas_refs": ["03.06", "02_Epistemology"],
+      "questions": [
+        "State the axiom in one sentence, as confessed, not as derived.",
+        "What would count as contradicting it? (If something internal could, it was never an axiom.)",
+        "Name one thing that FOLLOWS from it and one thing that does not, though people assume it does.",
+        "Which rival ground (materialism, Platonism, other) disputes it, and what is their best single argument?",
+        "Where is this axiom being asked to do derivational work it cannot do? Name the passage.",
+        "Whose confession is it — who is the named author of this axiom, and when?"
+      ]
+    },
+    "grammar_claim": {
+      "method": "first-principles reduction",
+      "atlas_refs": ["03.05", "03.01"],
+      "questions": [
+        "What single distinction carries this claim? State it without the claim's vocabulary.",
+        "Does the claim apply to itself? (e.g. a claim that all claims are X — is it X?)",
+        "Give one concrete case the claim handles well and one it handles badly.",
+        "What is lost if this distinction is dropped — name something that falls, however small.",
+        "What is the stopping point of the reduction, and why stop there rather than one step deeper?",
+        "Name the strongest rival formulation and why it was rejected."
+      ]
+    },
+    "science_rail": {
+      "method": "source audit",
+      "atlas_refs": ["04_Scientific_Methodology", "03.02"],
+      "questions": [
+        "Primary source and exact locator (paper, section, equation; not a summary of a summary).",
+        "What does the source NOT prove that a reader of this claim would assume it proves?",
+        "Under what model assumptions does the result hold, and which assumption is doing the most silent work?",
+        "What measurement or dataset would overturn it? Has anyone run it?",
+        "Name one rival model that explains the same observations. What does it cost to switch?",
+        "Is any symbol doing double duty (same letter, two meanings across the text)? List each."
+      ]
+    },
+    "structural_analogy": {
+      "method": "bridge discipline",
+      "atlas_refs": ["03.04", "10_Bridge_Register"],
+      "questions": [
+        "List exactly which relations the mapping preserves. Count them.",
+        "Name three disanalogies — places the two domains differ — and say which one breaks first under stress.",
+        "What is the kill condition: one observation or countermodel that ends this analogy?",
+        "Grade honestly: ISO / HOM / EMB / ANA / FAILED — and what would raise the grade one step?",
+        "Does any vocabulary word mean different things in the two domains here? Name it.",
+        "Has the mapping been tested on a NEGATIVE case (something that should NOT map)?"
+      ]
+    },
+    "bridge_claim": {
+      "method": "full F01 translation audit",
+      "atlas_refs": ["03.04", "03.05", "11_Unified_Model_Contract"],
+      "questions": [
+        "Were the two domains defined independently, before the bridge was drawn? Where are those definitions?",
+        "Which preservation dimensions were declared REQUIRED before grading? List them.",
+        "Run the loss register: for each required dimension — preserved, abstracted, lost, distorted, or smuggled? Any S (smuggled premise) fails the bridge immediately: name any.",
+        "Do the conclusions import any premise that exists only in the target domain? Quote it.",
+        "Semantic round-trip: translate source -> formal -> back. What qualifier died in transit?",
+        "What is the strongest countermodel a hostile reviewer would construct, and does the bridge survive it?",
+        "Kill condition: state the observation that would make you withdraw the bridge yourself."
+      ]
+    },
+    "formal_result": {
+      "method": "Lane 4 reproduction audit",
+      "atlas_refs": ["05_Mathematical_and_Formal_Verification"],
+      "questions": [
+        "Exact formal statement, copied character-for-character. Any paraphrase between source claim and statement?",
+        "Build status: BUILD-CLEAN / BUILD-SORRY / BUILD-FAILED / BUILD-UNATTEMPTED — and was it compiled in THIS review, or is a receipt being trusted? If trusted, has that receipt been reproduced under Lane 4?",
+        "Axiom footprint: run #print axioms (or equivalent). List every axiom, including sorryAx and native-decide trust.",
+        "Negative controls: what was mutated to make the checker REJECT a bad version? If none, the result is unproven against vacuity.",
+        "Statement fidelity: one sentence on what the encoding drops or fixes relative to the prose claim.",
+        "Scope of meaning: pure-formal / conditional-model / bridge-adjacent — and does the page say so in the same breath as the result?"
+      ]
+    },
+    "derivation_owed": {
+      "method": "debt tracking",
+      "atlas_refs": ["03.05"],
+      "questions": [
+        "What exactly is owed, stated as a debt: from what, to what conclusion?",
+        "Which piece of the framework is blocked until this is paid? Name it.",
+        "What is the smallest payment that discharges it (one lemma? one witness? one source check?)?",
+        "How old is this debt, and has it been quietly load-bearing in later work? Trace one dependency.",
+        "If it can never be paid, what must be demoted instead?"
+      ]
+    },
+    "christological_identification": {
+      "method": "boundary-condition test",
+      "atlas_refs": ["03.06", "08_Resurrection_and_Architecture"],
+      "questions": [
+        "Walk the seven constraints: divine identity invariant; true human nature assumed; liability without moral corruption; bodily resurrection; ascension distinct; Pentecost the Spirit's own work; no mechanism that denies the preceding. Which one is this model closest to violating?",
+        "Is any physical analogy being read as mechanism rather than illumination? Quote the sentence that could be misread.",
+        "Does the model change what may be said about the person, or only about the operating conditions?",
+        "Whose doctrine supplies the referent — name the tradition — and does the model flatten a tradition-specific meaning into a 'neutral' one?"
+      ]
+    },
+    "empirical_claim": {
+      "method": "source audit (empirical)",
+      "atlas_refs": ["04_Scientific_Methodology"],
+      "questions": [
+        "What was observed, by whom, with what instrument, recorded where (exact locator)?",
+        "Is the claim about the observation, or about the interpretation of the observation? Which sentence crosses that line?",
+        "Effect size and uncertainty: are they stated, or only significance?",
+        "One confound that survives the authors' own controls?",
+        "Would the claim survive if the measurement were re-run today by a skeptical lab? What would differ?"
+      ]
+    },
+    "historical_claim": {
+      "method": "source audit (historical)",
+      "atlas_refs": ["02_Epistemology"],
+      "questions": [
+        "Earliest source and its date; distance from the event in years and in copies.",
+        "Independent attestation: how many sources that did NOT copy each other?",
+        "What do the hostile or neutral sources say — the ones with no stake?",
+        "Is any part of the claim retrojection (a later concern read back into the record)?",
+        "What would a minimalist historian strike first, and do you agree?"
+      ]
+    }
+  },
+  "domain_packs": {
+    "note": "Axis A (domain) challenge packs. Axis B protocols ask 'is this warranted the way its kind must be'; the domain pack asks 'would a practitioner of these methods accept it'. Appended after the category protocol, before the universal block. Docs live in ..\\docs\\methods\\ (see ..\\docs\\METHODS_INDEX.md).",
+    "math_formal": ["mathematical-proof", "cartesian-doubt", "occams-razor", "fallacies", "first-principles"],
+    "physics": ["falsifiability", "scientific-method", "dimensional-analysis", "abductive-reasoning", "occams-razor"],
+    "information": ["bayesian-inference", "counterfactual-reasoning", "falsifiability", "analogical-reasoning", "fallacies"],
+    "mind_consciousness": ["cartesian-doubt", "socratic-method", "reflective-equilibrium", "counterfactual-reasoning", "fallacies"],
+    "morality": ["categorical-imperative", "reflective-equilibrium", "socratic-method", "principle-of-charity", "counterfactual-reasoning"],
+    "law_juridical": ["precedent-legal-reasoning", "analogical-reasoning", "categorical-imperative", "first-principles", "fallacies"],
+    "history_record": ["historical-method", "bayesian-inference", "biblical-hermeneutics", "counterfactual-reasoning", "principle-of-charity"],
+    "theology_doctrine": ["wesleyan-quadrilateral", "biblical-hermeneutics", "apophatic-theology", "socratic-method", "analogical-reasoning"],
+    "metaphysics_ontology": ["first-principles", "socratic-method", "occams-razor", "cartesian-doubt", "dialectic"],
+    "grammar_typing": ["first-principles", "socratic-method", "fallacies", "mathematical-proof", "counterfactual-reasoning"]
+  },
+  "universal_block": {
+    "note": "Every review, regardless of category, ends with these. This is where the checkbox becomes a cross-examination.",
+    "questions": [
+      "VERDICT — held / broke / overstated / revise, one word and one sentence why.",
+      "BLAST RADIUS — INERT / LOCAL / STRUCTURAL, and if STRUCTURAL, name what falls.",
+      "WHAT DID THE CHECKLIST NOT ASK? — one question this protocol failed to pose.",
+      "BUILDER'S-ADDITIONS COUNTERPOINT — the strongest case FOR the claim, made by someone who loves it. Steelman, don't strawman.",
+      "Your station name, model, and date — nobody is nameless."
+    ]
+  }
+}
